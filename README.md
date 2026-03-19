@@ -1,1 +1,3 @@
-# blackjack td01
+# blackjack td01 informatique miashs
+
+Nous allons
